@@ -21,7 +21,9 @@ Pour consulter le devoir sans exécuter le code :
 |:--:|---|---|
 | 1 | `consigne/Devoir_ANN_MLP_illustre_equations_graphiques.pdf` | Énoncé et exigences du devoir. |
 | 2 | `Rapport_Iris_Marwa_Daoudi.pdf` | Rapport final : théorie, préparation des données, expériences, interprétations, conclusion et annexes. |
-| 3 | `ANN_MLP_Iris.ipynb` | Implémentation complète, avec les cellules, tableaux et graphiques déjà enregistrés. |
+| 3 | `ANN_MLP_Iris.ipynb` | Implémentation complète, avec les cellules, tableaux et graphiques déjà enregistrés. 
+
+
 Le rapport PDF constitue le document principal à lire. Le notebook permet ensuite de vérifier la démarche, les formules et les résultats expérimentaux. Il n'est pas nécessaire de réexécuter le notebook pour consulter les sorties enregistrées.
 
 ## 3. Organisation du rapport
